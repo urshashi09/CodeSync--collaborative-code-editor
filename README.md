@@ -1,3 +1,4 @@
+
 # CodeSync
 
 CodeSync is a sleek, real-time collaborative code editor designed to provide a seamless pair-programming experience. Built with modern web technologies, it features a professional dark-themed IDE layout, live typing indicators, and instant document synchronization across multiple browsers.
@@ -10,6 +11,10 @@ CodeSync is a sleek, real-time collaborative code editor designed to provide a s
 - **Export Capabilities**: Instantly download the collaborative code to your local machine with the click of a button.
 - **Clean Navigation**: Leave workspaces gracefully with instant network status updates.
 - **Dockerized**: Fully containerized using a multi-stage Docker build for lightning-fast deployments.
+
+
+## 📸 Project UI
+<img src="https://github.com/user-attachments/assets/fa7f98b9-855f-49c4-9182-aa6ce1583580" alt="Project UI" width="100%" />
 
 ## Tech Stack
 
