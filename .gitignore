@@ -1,0 +1,29 @@
+# Node modules (ignore everywhere)
+node_modules/
+
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# Environment variables
+.env
+.env.*
+
+# Build outputs
+dist/
+build/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
+
+# Optional: lockfiles (usually keep them, but depends)
+# package-lock.json
+# yarn.lock
