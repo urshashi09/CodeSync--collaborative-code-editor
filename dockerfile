@@ -1,21 +1,18 @@
-FROM node:20-alpine as fronend-builder
-
-COPY ./frontend /app
-
+# Build Frontend
+FROM node:20-alpine as frontend-builder
 WORKDIR /app
-
+COPY ./frontend/package*.json ./
 RUN npm install
-
+COPY ./frontend ./
 RUN npm run build
 
+# Build Backend
 FROM node:20-alpine
-
-COPY ./backend /app
-
 WORKDIR /app
-
+COPY ./backend/package*.json ./
 RUN npm install
+COPY ./backend ./
+COPY --from=frontend-builder /app/dist ./public
 
-COPY --from=fronend-builder /app/dist /app/public
-
+EXPOSE 3000
 CMD ["node", "server.js"]

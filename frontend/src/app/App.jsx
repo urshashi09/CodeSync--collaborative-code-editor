@@ -77,6 +77,11 @@ function App() {
     URL.revokeObjectURL(url);
   };
 
+  const handleLeave = () => {
+    setUsername("");
+    window.history.pushState({}, "", "/");
+  };
+
   useEffect(()=>{
     if(username){
       const provider= new SocketIOProvider(
@@ -99,7 +104,7 @@ function App() {
       if (changes.added && changes.added.length > 0) {
         const myState = provider.awareness.getLocalState()?.user;
         if (myState) {
-          provider.awareness.setLocalStateField("user", { ...myState });
+          provider.awareness.setLocalStateField("user", { ...myState, _t: Date.now() });
         }
       }
     })
@@ -207,6 +212,16 @@ function App() {
         </ul>
       </div>
 
+      {/* Leave Room Button */}
+      <div className="p-4 border-t border-slate-800 shrink-0">
+        <button 
+          onClick={handleLeave}
+          className="w-full flex items-center justify-center gap-2 px-4 py-2 rounded-lg bg-red-500/10 hover:bg-red-500/20 text-red-400 font-medium transition-colors border border-red-500/20"
+        >
+          <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/><polyline points="16 17 21 12 16 7"/><line x1="21" y1="12" x2="9" y2="12"/></svg>
+          Leave Room
+        </button>
+      </div>
 
     </aside>
 
