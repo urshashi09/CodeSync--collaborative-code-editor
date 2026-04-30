@@ -72,5 +72,4 @@ CodeSync relies on **Yjs**, a high-performance CRDT (Conflict-free Replicated Da
 
 The `y-socket.io` library is used to broadcast these highly compressed binary state updates, as well as "awareness" events (like presence and typing status), directly between the clients and the Node.js backend over WebSockets.
 
-## License
-MIT
+
