@@ -13,8 +13,12 @@ CodeSync is a sleek, real-time collaborative code editor designed to provide a s
 - **Dockerized**: Fully containerized using a multi-stage Docker build for lightning-fast deployments.
 
 
+
+
 ## 📸 Project UI
 <img src="https://github.com/user-attachments/assets/fa7f98b9-855f-49c4-9182-aa6ce1583580" alt="Project UI" width="100%" />
+
+
 
 ## Tech Stack
 
